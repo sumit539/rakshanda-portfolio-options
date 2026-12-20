@@ -72,6 +72,37 @@ button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:1
 #photo-options .spiral-caption{color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
 #photo-options .ring-card,#photo-options .spiral-card,#photo-options .masonry figure,#photo-options .stack figure{background:#151824;color:#f4f1e8;border-color:rgba(255,255,255,.28)}
 #photo-options .scene{background:radial-gradient(520px 320px at 50% 50%,rgba(59,91,255,.25),transparent 70%);border-radius:24px}
+
+/* whole portfolio dark */
+:root{--cobalt:#3b5bff;--coral:#ff6b4a;--ivory:#0b0d14;--ink:#f4f1e8;--bone:#f4f1e8;--muted:#aab2c8;--glass:rgba(255,255,255,.045);--line:rgba(255,255,255,.16)}
+html{background:#0b0d14;color-scheme:dark}
+body{background:#0b0d14;color:var(--bone);position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(760px 460px at 50% -80px,rgba(59,91,255,.30),transparent 65%),radial-gradient(680px 440px at 88% 32%,rgba(255,107,74,.14),transparent 62%),radial-gradient(720px 520px at 8% 78%,rgba(59,91,255,.16),transparent 65%),linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px),#0b0d14;background-size:auto,auto,auto,56px 56px,56px 56px,auto}
+::selection{background:var(--coral);color:#fff}
+.pillnav{background:rgba(11,13,20,.82);border-color:var(--line);box-shadow:0 18px 50px rgba(0,0,0,.45);color:var(--bone)}
+.pillnav a{color:#d8dbe8}.pillnav a:hover{background:var(--cobalt);color:#fff}.pillnav a.back{color:#ff9a82}
+.eyebrow{color:#8ea6ff}.lede{color:#e9e6dc}.hero p{color:var(--muted)}.hero .lede{color:#e9e6dc}
+.hero-fig{background:#151824;border-color:rgba(255,255,255,.28);box-shadow:14px 14px 0 rgba(59,91,255,.85),0 34px 80px rgba(0,0,0,.55);color:var(--bone)}
+.hero-fig img{filter:saturate(1.05)}
+.cta{border-color:rgba(255,255,255,.35);box-shadow:0 16px 40px rgba(255,107,74,.22)}.cta.alt{background:rgba(255,255,255,.07);color:#fff;backdrop-filter:blur(6px)}.cta:hover{background:var(--cobalt);color:#fff}
+section{color:var(--bone)}h2 em{color:#8ea6ff}section p,section li{color:#c7ccdd}
+.choice,.panel,.opt{background:var(--glass);border-color:var(--line);color:var(--bone);box-shadow:0 26px 64px rgba(0,0,0,.42);backdrop-filter:blur(8px)}
+.choice p{color:var(--muted)}.choice:hover{background:rgba(59,91,255,.88);color:#fff}.choice:hover p{color:#e6eaff}
+.ph{border-color:rgba(142,166,255,.45);background:rgba(59,91,255,.08);color:#c7ccdd}
+.crumple{background:linear-gradient(135deg,#1a1e2e,#121624 35%,#1d2236 55%,#10131f 80%,#181c2b);border-color:rgba(255,255,255,.22);color:var(--bone);box-shadow:8px 10px 0 rgba(0,0,0,.45),0 24px 54px rgba(0,0,0,.4)}
+.crumple p{color:#c7ccdd}.crumple small{color:#8ea6ff;letter-spacing:.12em}
+.books .book{border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 54px rgba(0,0,0,.45)}.book:nth-child(odd){background:linear-gradient(160deg,#243a9e,#16225f)}.book:nth-child(even){background:linear-gradient(160deg,#c94a30,#7c2818)}
+.edu div{border-top-color:var(--line)}.edu b{color:#fff}.edu p{color:#c7ccdd}
+footer{background:radial-gradient(640px 360px at 50% 0%,rgba(59,91,255,.34),transparent 65%),#080a10;color:#fff;border-top:1px solid var(--line)}footer p{color:var(--muted)}footer h2 em{color:#ff9a82}
+.opt-label{background:#f4f1e8;color:#0b0d14}.hint{color:var(--muted)}
+button{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.42)}button:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.ring-card,.spiral-card,.masonry figure,.stack figure{background:#151824;color:var(--bone);border-color:rgba(255,255,255,.28);box-shadow:0 26px 58px rgba(0,0,0,.55)}
+.strip figure,.slide{border-color:rgba(255,255,255,.3);box-shadow:0 26px 58px rgba(0,0,0,.55)}
+.spiral-wrap{background:radial-gradient(circle at 50% 46%,rgba(59,91,255,.32),rgba(255,255,255,.03) 55%,transparent 78%);border-color:rgba(255,255,255,.16)}
+.spiral-wrap::before{background:repeating-radial-gradient(circle,transparent 0 54px,rgba(255,255,255,.09) 54px 55px)}
+.spiral-caption{color:#fff}
+#photo-options{background:transparent}
+@media(max-width:760px){.pillnav{top:10px}.hero-fig{box-shadow:8px 8px 0 rgba(59,91,255,.85),0 26px 60px rgba(0,0,0,.55)}}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:104px}.choices,.split,.books{grid-template-columns:1fr}.scene{height:380px}.ring{width:190px;height:250px}.ring-card{transform:rotateY(calc(var(--i)*60deg)) translateZ(235px)}.edu div{grid-template-columns:1fr;gap:4px}section{padding:56px 18px}.opt{padding:20px 14px}.spiral-wrap{height:540px}.spiral-card{width:138px;height:178px;margin:-89px 0 0 -69px}.spiral-caption{font-size:19px}}
 </style></head><body>
 <nav class="pillnav"><a class="back" href="https://rakshanda-portfolio-options.vercel.app/">← All options</a><a href="#now">Now</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#photographs">Photographs</a><a href="#photo-options">Photo options</a><a href="#books">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
