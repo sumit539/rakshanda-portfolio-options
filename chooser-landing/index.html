@@ -55,6 +55,23 @@ button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:1
 .slide{position:relative;border:2px solid var(--ink);border-radius:24px;overflow:hidden;background:#000}
 .slide img{width:100%;height:min(72vh,620px);object-fit:cover;display:block}
 .slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 22px 18px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));font-family:'Instrument Serif',serif;font-style:italic;font-size:26px}
+
+/* dark gallery section */
+#photo-options{max-width:none;background:#0b0d14;color:#f4f1e8;padding:90px max(22px,calc((100vw - 1080px)/2));position:relative;overflow:hidden}
+#photo-options::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 50% 0%,rgba(59,91,255,.28),transparent 65%),radial-gradient(600px 400px at 85% 70%,rgba(255,107,74,.14),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,auto,56px 56px,56px 56px;pointer-events:none}
+#photo-options>*{position:relative;z-index:1}
+#photo-options h2 em{color:#8ea6ff}
+#photo-options .hint{color:#aab2c8}
+#photo-options .opt{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.18);box-shadow:0 30px 70px rgba(0,0,0,.45);backdrop-filter:blur(6px)}
+#photo-options .opt-label{background:#f4f1e8;color:#0b0d14}
+#photo-options .controls button{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+#photo-options .controls button:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+#photo-options .controls button:active{background:var(--cobalt);color:#fff}
+#photo-options .spiral-wrap{background:radial-gradient(circle at 50% 46%,rgba(59,91,255,.32),rgba(255,255,255,.03) 55%,transparent 78%);border-color:rgba(255,255,255,.16)}
+#photo-options .spiral-wrap::before{background:repeating-radial-gradient(circle,transparent 0 54px,rgba(255,255,255,.09) 54px 55px)}
+#photo-options .spiral-caption{color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+#photo-options .ring-card,#photo-options .spiral-card,#photo-options .masonry figure,#photo-options .stack figure{background:#151824;color:#f4f1e8;border-color:rgba(255,255,255,.28)}
+#photo-options .scene{background:radial-gradient(520px 320px at 50% 50%,rgba(59,91,255,.25),transparent 70%);border-radius:24px}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:104px}.choices,.split,.books{grid-template-columns:1fr}.scene{height:380px}.ring{width:190px;height:250px}.ring-card{transform:rotateY(calc(var(--i)*60deg)) translateZ(235px)}.edu div{grid-template-columns:1fr;gap:4px}section{padding:56px 18px}.opt{padding:20px 14px}.spiral-wrap{height:540px}.spiral-card{width:138px;height:178px;margin:-89px 0 0 -69px}.spiral-caption{font-size:19px}}
 </style></head><body>
 <nav class="pillnav"><a class="back" href="https://rakshanda-portfolio-options.vercel.app/">← All options</a><a href="#now">Now</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#photographs">Photographs</a><a href="#photo-options">Photo options</a><a href="#books">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
