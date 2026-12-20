@@ -16,3 +16,7 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 
 Images are embedded as base64 data URIs in the HTML files in this repo,
 so each `index.html` is self-contained.
+
+
+## Fix note (21 Dec 2026)
+Sites are now multi-file: index.html + img1.jpg... deployed together to Vercel (images verified live 200). Binary JPGs cannot be pushed via the GitHub snapshot connector, so they are not in this repo; chooser-landing/index-embedded.html is a standalone embedded copy that works alone.
