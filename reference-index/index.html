@@ -75,6 +75,21 @@ footer a{border-bottom:2px solid var(--red)}
  .contact-grid{grid-template-columns:1fr}#preview{display:none}.sec-head .tag{display:none}
 }
 @media(hover:none){#preview{display:none}}
+
+/* mobile-compat-fix */
+html,body{overflow-x:clip;max-width:100%}
+img,video{max-width:100%}
+@media(max-width:640px){
+ button{min-height:44px!important;padding-top:10px;padding-bottom:10px}
+ nav a,header a,.back,.pillnav a,.pill a,a.back{min-height:44px;display:inline-flex;align-items:center}
+ .sec-head{flex-wrap:wrap;gap:4px 12px}
+ .sec-no{white-space:normal!important}
+ h1{overflow-wrap:break-word}
+ .hero{max-width:100vw}
+ section{scroll-margin-top:76px}
+}
+@media(max-width:640px){footer a{min-height:44px;display:inline-flex;align-items:center}}
+@media(max-width:640px){body{padding-bottom:84px}}
 </style></head>
 <body data-template="brutal-index hover-preview">
 <header class="topbar"><b>Rakshanda Afrin</b><div class="mid"><span>Researcher / Writer / Photographer</span><span>Delhi, India</span><span id="clock">--:--:-- IST</span></div><a class="back" href="https://rakshanda-portfolio-options.vercel.app/">← All options</a></header>
