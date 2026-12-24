@@ -11,14 +11,16 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 6. Index (brutal minimal list) — https://rakshanda-opt-reference.vercel.app/ (`reference-index/`)
 7. Playful Scrapbook — https://rakshanda-opt-playful.vercel.app/ (`playful-framer/`)
 8. Aspect Ratio (`aspect-ratio/`)
-9. Double Projection (`double-projection/`)
-10. Finding Aid (`finding-aid/`)
-11. House Seats (`house-seats/`)
-12. Viewing Table (`viewing-table/`)
-13. Footnotes (`footnotes/`)
-14. Picture House (`picture-house/`)
-15. Song Booklet (`song-booklet/`)
-16. Closed Captions (`closed-captions/`)
+9. Finding Aid (`finding-aid/`)
+10. House Seats (`house-seats/`)
+11. Viewing Table (`viewing-table/`)
+12. Footnotes (`footnotes/`)
+13. Picture House (`picture-house/`)
+14. Song Booklet (`song-booklet/`)
+15. Closed Captions (`closed-captions/`)
+16. Her Things (`her-things/`)
+17. Desktop (`desktop/`)
+18. Wander (`wander/`)
 
 `previous-live/index.html` is the previous live portfolio
 (https://rakshanda-afrin-portfolio.vercel.app/).
@@ -30,9 +32,16 @@ so each `index.html` is self-contained.
 ## Fix note (21 Dec 2026)
 Sites are now multi-file: index.html + img1.jpg... deployed together to Vercel (images verified live 200). Binary JPGs cannot be pushed via the GitHub snapshot connector, so they are not in this repo; chooser-landing/index-embedded.html is a standalone embedded copy that works alone.
 
-## Options 8-16
+## Options 8-18
 These sit inside the hub and are linked with relative paths, so deploying the repo root publishes the hub and all of them together.
 Each folder is self-contained: `index.html` (inline CSS and JS, no build step), `img1.jpg` to `img8.jpg` (the sample photographs) and `preview.jpg` (the hub card).
 The hub's own `img1.jpg` to `img4.jpg` are now in the repo root.
 Text in [square brackets] is placeholder for Rakshanda to supply. The fields are listed in `CONTENT-INVENTORY.md`.
 `song-booklet/` also has `print1.png` to `print8.png`: two-ink halftone versions of the sample photographs, to be remade when hers replace them.
+
+## Free resources used in options 16-18
+- Objects: 3D models from [Poly Haven](https://polyhaven.com/models), CC0 (public domain), rendered to images.
+- Weather: [Open-Meteo](https://open-meteo.com/), no key needed. Free for non-commercial use; data is CC BY 4.0.
+- Fonts: Google Fonts, open licences.
+
+The Hindi and Urdu spellings of her name in `her-things/` need Rakshanda's confirmation.
