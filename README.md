@@ -52,8 +52,8 @@ Text in [square brackets] is placeholder for Rakshanda to supply. The fields are
 - Place photographs `night-map/place-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
 - Horse in `zoetrope/`: Eadweard Muybridge, Animal Locomotion, plate 626, 1887, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Horse_Annie_G._galloping_with_rider_(rbm-QP301M8-1887-626).jpg), background removed.
 - Map in `first-light/`: "Eastern Bengal, Assam, Burmah, and parts of China and Siam", Survey of India, 1870, corrected to 1875, from the Bibliothèque nationale de France via Wikimedia Commons, public domain, straightened and recoloured.
-- Railway, stations, river and state shapes in `first-light/`: © OpenStreetMap contributors (ODbL). State shapes are simplified and approximate.
+- River and state shapes in `first-light/`: © OpenStreetMap contributors (ODbL). State shapes are simplified and approximate.
 - Town lights in `first-light/map/built.webp`: World Settlement Footprint Evolution, DLR, CC BY 4.0, adapted. The spread before 1985 is an illustration.
-- Film, cinema and railway dates in `first-light/` come from press accounts and Wikipedia, linked on the page ("About this map"). Some accounts disagree and a few railway years are estimates. Rakshanda should check them.
+- Film and cinema dates in `first-light/` come from press accounts and Wikipedia, linked on the page ("About this map"). Some accounts disagree. Rakshanda should check them.
 - Photographs `first-light/place-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
 - Fonts: Google Fonts, open licences.
