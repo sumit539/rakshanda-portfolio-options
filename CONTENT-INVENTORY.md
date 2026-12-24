@@ -1,6 +1,6 @@
 # Content inventory
 
-Fields found across the seven existing options. Options 8-19 carry all of them.
+Fields found across the seven existing options. Options 8-20 carry all of them.
 "Known" means the repo or the brief states it. "Needed" means it is still a placeholder.
 
 | Section | Field | Status |

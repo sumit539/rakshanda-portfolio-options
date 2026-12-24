@@ -22,6 +22,7 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 17. Desktop (`desktop/`)
 18. Wander (`wander/`)
 19. Night Map (`night-map/`)
+20. Zoetrope (`zoetrope/`)
 
 `previous-live/index.html` is the previous live portfolio
 (https://rakshanda-afrin-portfolio.vercel.app/).
@@ -44,5 +45,9 @@ Text in [square brackets] is placeholder for Rakshanda to supply. The fields are
 - Objects: 3D models from [Poly Haven](https://polyhaven.com/models), CC0 (public domain), rendered to images.
 - Weather: [Open-Meteo](https://open-meteo.com/), no key needed. Free for non-commercial use; data is CC BY 4.0.
 - Map in `night-map/`: "Delhi and Vicinity", Survey of India, 1912, from the Bibliothèque nationale de France via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Delhi_and_vicinity._1-31.680_-_Published_under_the_direction_of_colonel_S._G._Burrard..._-_btv1b53063627b.jpg), public domain, recoloured.
-- Cinema dates in `night-map/` come from press accounts linked on the page ("About this map"). Some accounts disagree, and positions are approximate. Rakshanda should check them.
+- Cinema and gallery dates in `night-map/` come from press accounts and Wikipedia, linked on the page ("About this map"). Some accounts disagree, and positions are approximate. Rakshanda should check them.
+- Metro tracks, stations and avenues in `night-map/`: © OpenStreetMap contributors (ODbL). Station opening dates: Wikipedia.
+- City lights in `night-map/map/built.webp`: World Settlement Footprint Evolution, DLR, CC BY 4.0, adapted. The spread before 1985 is an illustration.
+- Place photographs `night-map/place-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
+- Horse in `zoetrope/`: Eadweard Muybridge, Animal Locomotion, plate 626, 1887, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Horse_Annie_G._galloping_with_rider_(rbm-QP301M8-1887-626).jpg), background removed.
 - Fonts: Google Fonts, open licences.
