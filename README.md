@@ -21,6 +21,7 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 16. Her Things (`her-things/`)
 17. Desktop (`desktop/`)
 18. Wander (`wander/`)
+19. Night Map (`night-map/`)
 
 `previous-live/index.html` is the previous live portfolio
 (https://rakshanda-afrin-portfolio.vercel.app/).
@@ -32,16 +33,16 @@ so each `index.html` is self-contained.
 ## Fix note (21 Dec 2026)
 Sites are now multi-file: index.html + img1.jpg... deployed together to Vercel (images verified live 200). Binary JPGs cannot be pushed via the GitHub snapshot connector, so they are not in this repo; chooser-landing/index-embedded.html is a standalone embedded copy that works alone.
 
-## Options 8-18
+## Options 8-19
 These sit inside the hub and are linked with relative paths, so deploying the repo root publishes the hub and all of them together.
 Each folder is self-contained: `index.html` (inline CSS and JS, no build step), `img1.jpg` to `img8.jpg` (the sample photographs) and `preview.jpg` (the hub card).
 The hub's own `img1.jpg` to `img4.jpg` are now in the repo root.
 Text in [square brackets] is placeholder for Rakshanda to supply. The fields are listed in `CONTENT-INVENTORY.md`.
 `song-booklet/` also has `print1.png` to `print8.png`: two-ink halftone versions of the sample photographs, to be remade when hers replace them.
 
-## Free resources used in options 16-18
+## Free resources used in options 16-19
 - Objects: 3D models from [Poly Haven](https://polyhaven.com/models), CC0 (public domain), rendered to images.
 - Weather: [Open-Meteo](https://open-meteo.com/), no key needed. Free for non-commercial use; data is CC BY 4.0.
+- Map in `night-map/`: "Delhi and Vicinity", Survey of India, 1912, from the Bibliothèque nationale de France via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Delhi_and_vicinity._1-31.680_-_Published_under_the_direction_of_colonel_S._G._Burrard..._-_btv1b53063627b.jpg), public domain, recoloured.
+- Cinema dates in `night-map/` come from press accounts linked on the page ("About this map"). Some accounts disagree, and positions are approximate. Rakshanda should check them.
 - Fonts: Google Fonts, open licences.
-
-The Hindi and Urdu spellings of her name in `her-things/` need Rakshanda's confirmation.

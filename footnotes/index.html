@@ -9,7 +9,7 @@
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html,body{overflow-x:clip;max-width:100%}
 img{max-width:100%;display:block}a{color:inherit}ul,ol{list-style:none;padding:0}button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
-body{--ink:#0c0c0c;--hl:#dcff4f;--blue:#1a3fd0;background:#fff;color:var(--ink);font:400 18px/1.5 "STIX Two Text",Georgia,serif}
+body{--ink:#0c0c0c;--hl:#0c0c0c;--blue:#8a1f2b;background:#fff;color:var(--ink);font:400 18px/1.5 "STIX Two Text",Georgia,serif}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(18px,4vw,56px)}
 .bar a,.bar button{min-height:44px;display:inline-flex;align-items:center;color:var(--blue);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
@@ -29,6 +29,16 @@ dl{margin:0}.r{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;p
 .figs{columns:2;column-gap:28px}figure{margin:0 0 26px;break-inside:avoid}figure img{width:100%;height:auto}figcaption{font-size:16px;line-height:1.4;padding-top:8px}
 @media(max-width:760px){summary{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 0}.lab{text-align:left}.body{margin-left:0;margin-bottom:24px}.r{grid-template-columns:minmax(0,1fr);gap:0}.figs{columns:1}}
 @media print{.bar{display:none}}
+
+body{background:#f7f8f8}.bar a,.bar button{text-decoration:none}.bar a:hover,.bar button:hover{text-decoration:underline}
+.say{font-size:clamp(25px,min(2.9vw,4.3svh),44px);line-height:1.2;letter-spacing:-.018em}.say h1{font-weight:400}.lab{font-weight:400;font-style:italic;transition:opacity .3s}
+summary{transition:opacity .35s}.say u,.say h1{background:linear-gradient(currentColor,currentColor) 0 96%/100% 1px no-repeat}.say h1{background-size:0 1px}
+summary:hover u,summary:hover h1,details[open] u,details[open] h1{background:linear-gradient(var(--blue),var(--blue)) 0 96%/100% 2px no-repeat;color:var(--blue)}.say u,.say h1{transition:color .3s}
+@media(hover:hover){main:has(summary:hover) summary:not(:hover){opacity:.3}main:has(summary:focus-visible) summary{opacity:1}}
+.body{border:0;margin-bottom:56px;padding:14px 0 6px;position:relative}.note{color:var(--blue)}.t{font-weight:500}
+#peek{position:fixed;left:0;top:0;width:210px;z-index:5;pointer-events:none;opacity:0;transition:opacity .3s}#peek.on{opacity:1}#peek img{width:100%;height:auto;display:block}
+figure img{transition:scale .8s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:760px){.body{padding-top:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style></head>
 <body>
@@ -114,6 +124,17 @@ function fromHash(){var d=location.hash&&document.getElementById(location.hash.s
 addEventListener("hashchange",fromHash);fromHash();
 var was=[];addEventListener("beforeprint",function(){was=notes.map(function(d){return d.open});notes.forEach(function(d){d.open=true})});
 addEventListener("afterprint",function(){notes.forEach(function(d,i){d.open=was[i]})});
+
+// Notes unfold; and hovering the photographs line lets a few prints follow the cursor
+var calm=matchMedia("(prefers-reduced-motion:reduce)").matches,E="cubic-bezier(.22,.8,.2,1)";
+if(!calm)notes.forEach(function(d){d.firstElementChild.addEventListener("click",function(e){e.preventDefault();var b=d.querySelector(".body");if(d._a){d._a.cancel();d._a=null}
+  if(!d.open){d.open=true;var h=b.offsetHeight;b.style.overflow="clip";d._a=b.animate([{height:0,paddingTop:0,paddingBottom:0,marginTop:0,marginBottom:0,opacity:0},{height:h+"px",opacity:1}],{duration:Math.min(760,380+h/6),easing:E});d._a.onfinish=function(){b.style.overflow="";d._a=null}}
+  else{b.style.overflow="clip";d._a=b.animate([{height:b.offsetHeight+"px",opacity:1},{height:0,paddingTop:0,paddingBottom:0,marginTop:0,marginBottom:0,opacity:0}],{duration:360,easing:"ease-in-out"});d._a.onfinish=function(){d.open=false;b.style.overflow="";d._a=null}}})});
+if(!calm&&matchMedia("(hover:hover)").matches){var pk=document.createElement("div"),pi=new Image(),s=document.querySelector("#photographs summary"),last=0,n=0,tx=0,ty=0,x=0,y=0,r=0;pk.id="peek";pk.setAttribute("aria-hidden","true");pi.alt="";pi.src="img1.jpg";pk.appendChild(pi);document.body.appendChild(pk);
+var mv=function(){x+=(tx-x)*.14;y+=(ty-y)*.14;pk.style.transform="translate("+x+"px,"+y+"px)";r=pk.classList.contains("on")?requestAnimationFrame(mv):0};
+s.addEventListener("pointermove",function(e){if(s.parentNode.open){pk.classList.remove("on");return}tx=Math.min(innerWidth-240,e.clientX+28);ty=Math.max(20,Math.min(innerHeight-330,e.clientY-150));if(!pk.classList.contains("on")){x=tx;y=ty;last=0;pk.classList.add("on")}if(!last||Math.abs(e.clientX-last)>90){last=e.clientX;n=n%8+1;pi.src="img"+n+".jpg"}if(!r)r=requestAnimationFrame(mv)});
+s.addEventListener("pointerleave",function(){pk.classList.remove("on")});s.addEventListener("click",function(){pk.classList.remove("on")});
+notes.forEach(function(d,i){d.animate([{opacity:0,transform:"translateY(12px)"},{opacity:1,transform:"none"}],{duration:800,delay:i*55,easing:E,fill:"backwards"})})}
 })();
 </script>
 </body></html>
