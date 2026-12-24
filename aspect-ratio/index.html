@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rakshanda Afrin — Aspect Ratio</title>
+<meta name="description" content="Rakshanda Afrin: PhD related to film at Jamia Millia Islamia, writer and photographer in Delhi.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%;display:block}a{color:inherit}ul,ol{list-style:none;padding:0}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
+body{background:#fff;color:#17181c;font:400 17px/1.5 "Instrument Sans",sans-serif}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,.ratio b,.fr h3,.sub{font-family:Anybody,sans-serif}
+.top{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,1fr);gap:clamp(24px,5vw,80px);align-items:center;padding:32px clamp(20px,5vw,72px) 84px}
+.chart{position:relative;aspect-ratio:1.243;width:100%;max-width:calc((100svh - 120px)*1.243);margin:auto}
+.gate{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:3px solid var(--c);transition:background .25s}
+.gate.on{background:var(--c);z-index:1}
+.chart h1{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:42%;text-align:center;font-size:clamp(20px,3.5vw,54px);font-weight:750;font-stretch:78%;line-height:.98;pointer-events:none}
+.chart.lit-dark h1{color:#fff}
+.lead{font-size:19px;max-width:36ch;margin-bottom:22px}
+.legend a{display:grid;grid-template-columns:18px 1fr auto;gap:12px;align-items:center;min-height:44px;text-decoration:none;border-top:1px solid #d5d6da}
+.legend i{height:14px;border-radius:1px}.legend b{font-weight:600}.legend span{font-variant-numeric:tabular-nums}
+.legend a:hover b,.legend a:focus-visible b{text-decoration:underline;text-underline-offset:4px}
+section{background:var(--bg);color:var(--fg);padding:clamp(56px,8vw,110px) clamp(20px,5vw,72px)}
+section header{display:grid;grid-template-columns:1fr auto;gap:6px 32px;align-items:end;margin-bottom:36px}
+h2{font-size:clamp(40px,7.4vw,112px);font-weight:800;line-height:.92;font-stretch:calc(var(--wd)*1%)}
+.ratio{text-align:right;line-height:1.25}.ratio b{display:block;font-size:clamp(26px,3vw,44px);font-weight:500;font-stretch:calc(var(--wd)*1%);font-variant-numeric:tabular-nums}
+.note{grid-column:1/-1;font-size:18px}
+.frames{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:14px;align-items:start}
+#field-notes,#research{--n:3}#writing,#photographs,#education,#contact{--n:2}#about{--n:5}
+.fr{width:100%;aspect-ratio:var(--r);background:#fff;color:#17181c;padding:clamp(16px,1.7vw,26px);display:flex;flex-direction:column;gap:8px}
+.fr h3{font-size:clamp(19px,1.75vw,27px);font-weight:650;line-height:1.12;font-stretch:clamp(80%,calc(var(--wd)*1%),130%)}
+.fr .k{font-weight:600;font-size:15px;margin-bottom:auto}.fr .m{font-size:15px;font-weight:500}.fr p{font-size:16px}
+.tbc{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.pic{aspect-ratio:auto;padding:0;background:none;color:inherit;gap:10px}.pic button{position:relative;border:0;padding:0;background:#000;width:100%;aspect-ratio:var(--r);overflow:hidden;display:block}
+.pic img{width:100%;height:100%;object-fit:cover}.pic button[aria-pressed=true]{aspect-ratio:auto}.pic button[aria-pressed=true] img{height:auto;max-height:80svh;object-fit:contain}
+.hint{position:absolute;right:10px;bottom:10px;background:#fff;color:#17181c;font-size:14px;font-weight:600;padding:5px 10px}
+.pic figcaption{font-size:16px;padding-bottom:14px}.port{padding:0;overflow:hidden}.port img{width:100%;height:100%;object-fit:cover}
+#contact{--n:1;padding-bottom:130px}#contact .frames{grid-template-columns:repeat(3,minmax(0,1fr))}
+#intro .frames{--n:3}
+.sub{font-size:clamp(28px,3.4vw,48px);font-weight:750;margin:56px 0 6px;font-stretch:115%}.subnote{margin-bottom:22px;max-width:56ch;font-size:18px}
+.back,.gauge{position:fixed;bottom:14px;z-index:20;background:#17181c;color:#fff;min-height:44px;display:flex;align-items:center;padding:0 16px;font-size:15px;font-weight:600;text-decoration:none;box-shadow:0 0 0 1px rgba(255,255,255,.45)}
+.back{left:14px}.gauge{right:14px;gap:12px}.gauge i{display:block;border:2px solid #fff;transition:width .45s cubic-bezier(.3,.8,.3,1),height .45s cubic-bezier(.3,.8,.3,1)}.gauge span{font-variant-numeric:tabular-nums}
+@media(max-width:1000px){.frames,#intro .frames{--n:2}#about{--n:3}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);align-content:start;padding-top:24px}.frames,#intro .frames,#contact .frames{grid-template-columns:minmax(0,1fr)}#about .frames{grid-template-columns:1fr 1fr}#about .fr:nth-child(2){grid-column:1/-1;aspect-ratio:auto}section header{grid-template-columns:1fr}.ratio{text-align:left}h2{font-size:clamp(30px,9.8vw,72px);font-stretch:clamp(50%,calc(var(--wd)*1%),112%)}.ratio b{font-stretch:100%}.gate{border-width:2px}.fr h3{font-stretch:100%}#about .fr{padding:14px}#about .port{padding:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<a class="back" href="https://rakshanda-portfolio-options.vercel.app/">← All options</a>
+<a class="gauge" href="#top" aria-label="Back to the framing chart"><i id="gi" style="width:32px;height:24px"></i><span id="gt">1.33 Introduction</span></a>
+<div class="top" id="top">
+<div class="chart" id="chart">
+<a class="gate" data-k="intro" href="#intro" tabindex="-1" aria-hidden="true" style="--c:#17181c;width:69.43%;height:64.90%"></a>
+<a class="gate" data-k="now" href="#now" tabindex="-1" aria-hidden="true" style="--c:#a9d3f5;width:80.32%;height:56.10%"></a>
+<a class="gate" data-k="research" href="#research" tabindex="-1" aria-hidden="true" style="--c:#f2583e;width:70.47%;height:63.95%"></a>
+<a class="gate" data-k="writing" href="#writing" tabindex="-1" aria-hidden="true" style="--c:#f4b9d3;width:77.57%;height:58.10%"></a>
+<a class="gate" data-k="field-notes" href="#field-notes" tabindex="-1" aria-hidden="true" style="--c:#0d6a54;width:65.68%;height:68.62%"></a>
+<a class="gate" data-k="photographs" href="#photographs" tabindex="-1" aria-hidden="true" style="--c:#25273a;width:93.07%;height:48.42%"></a>
+<a class="gate" data-k="books" href="#books" tabindex="-1" aria-hidden="true" style="--c:#cbd83f;width:81.89%;height:55.03%"></a>
+<a class="gate" data-k="education" href="#education" tabindex="-1" aria-hidden="true" style="--c:#cabffa;width:89.30%;height:50.46%"></a>
+<a class="gate" data-k="about" href="#about" tabindex="-1" aria-hidden="true" style="--c:#f59a23;width:45.05%;height:100.02%"></a>
+<a class="gate" data-k="contact" href="#contact" tabindex="-1" aria-hidden="true" style="--c:#1f3fc4;width:100.02%;height:45.05%"></a>
+<h1>Rakshanda Afrin</h1>
+</div>
+<div><p class="lead">Rakshanda Afrin is an arts student in Delhi, doing a PhD related to film at Jamia Millia Islamia. She is also a writer and photographer.</p>
+<nav aria-label="Sections"><ul class="legend">
+<li><a data-k="intro" href="#intro"><i style="background:#17181c"></i><b>Introduction</b><span>1.33</span></a></li>
+<li><a data-k="now" href="#now"><i style="background:#a9d3f5"></i><b>Now</b><span>1.78</span></a></li>
+<li><a data-k="research" href="#research"><i style="background:#f2583e"></i><b>Research</b><span>1.37</span></a></li>
+<li><a data-k="writing" href="#writing"><i style="background:#f4b9d3"></i><b>Writing</b><span>1.66</span></a></li>
+<li><a data-k="field-notes" href="#field-notes"><i style="background:#0d6a54"></i><b>Field notes</b><span>1.19</span></a></li>
+<li><a data-k="photographs" href="#photographs"><i style="background:#25273a"></i><b>Photographs</b><span>2.39</span></a></li>
+<li><a data-k="books" href="#books"><i style="background:#cbd83f"></i><b>Books</b><span>1.85</span></a></li>
+<li><a data-k="education" href="#education"><i style="background:#cabffa"></i><b>Education</b><span>2.20</span></a></li>
+<li><a data-k="about" href="#about"><i style="background:#f59a23"></i><b>About</b><span>0.56</span></a></li>
+<li><a data-k="contact" href="#contact"><i style="background:#1f3fc4"></i><b>Contact</b><span>2.76</span></a></li>
+</ul></nav></div>
+</div>
+<main>
+<section id="intro" data-r="1.33" data-n="Introduction" style="--r:1.33;--bg:#17181c;--fg:#fff;--wd:85">
+<header><h2>Introduction</h2><p class="ratio"><b>1.33</b> Silent frame</p></header>
+<div class="frames"><article class="fr"><p class="k">Name</p><h3>Rakshanda Afrin</h3><p>Researcher, writer, photographer</p></article>
+<article class="fr"><p class="k">Short bio</p><h3>A PhD related to film</h3><p>Rakshanda Afrin is an arts student in Delhi, doing a PhD related to film at Jamia Millia Islamia. She is also a writer and photographer. Before this: Arts &amp; Aesthetics at JNU, and journalism at Xavier Institute of Communications and Delhi College of Arts and Commerce.</p></article>
+<article class="fr"><p class="k">Location and affiliation</p><h3>Delhi, India</h3><p>PhD, Jamia Millia Islamia</p></article></div>
+</section>
+
+<section id="now" data-r="1.78" data-n="Now" style="--r:1.78;--bg:#a9d3f5;--fg:#10212e;--wd:105">
+<header><h2>Now</h2><p class="ratio"><b>1.78</b> Television</p><p class="note">Last updated <span class="ph">[month year]</span></p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Researching</p><h3><span class="ph">[Current chapter or question]</span></h3><p><span class="ph">[Where the work is this month — an archive, a field site, a draft that will not behave.]</span></p></article>
+<article class="fr tbc"><p class="k">Writing</p><h3><span class="ph">[Current writing]</span></h3><p><span class="ph">[A chapter, an essay, a photo series — whatever is actually open in the next tab.]</span></p></article>
+<article class="fr tbc"><p class="k">Reading</p><h3><span class="ph">[Book on her desk]</span></h3><p><span class="ph">[One line on why this one, now.]</span></p></article>
+<article class="fr tbc"><p class="k">Photographing</p><h3><span class="ph">[Place she keeps returning to]</span></h3><p><span class="ph">[The series in progress, and what she is looking for in it.]</span></p></article>
+<article class="fr tbc"><p class="k">Listening</p><h3><span class="ph">[Podcast, playlist or raga]</span></h3><p><span class="ph">[What is on while she writes.]</span></p></article>
+<article class="fr tbc"><p class="k">Open to</p><h3><span class="ph">[Talks, commissions, collaborations]</span></h3><p><span class="ph">[What she would like to hear about — or “nothing this semester”, said plainly.]</span></p></article></div>
+</section>
+
+<section id="research" data-r="1.37" data-n="Research" style="--r:1.37;--bg:#f2583e;--fg:#1f0803;--wd:87">
+<header><h2>Research</h2><p class="ratio"><b>1.37</b> Academy ratio</p><p class="note">PhD in progress</p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Thesis title</p><h3><span class="ph">[Her thesis title, or the working question she is chasing.]</span></h3><p>PhD, Jamia Millia Islamia, in progress</p></article>
+<article class="fr tbc"><p class="k">Description</p><h3>What the thesis is about</h3><p><span class="ph">[Three or four lines, written for a curious stranger rather than an examiner: what she is studying, where, and why it matters to her.]</span></p></article>
+<article class="fr tbc"><p class="k">Interests</p><h3><span class="ph">[Research interest one]</span></h3><p><span class="ph">[Research interest two]</span><br><span class="ph">[Research interest three]</span></p></article>
+<article class="fr tbc"><p class="k">Method</p><h3><span class="ph">[A method — fieldwork, archives, interviews]</span></h3><p>Materials: <span class="ph">[The texts, images, or places the project works with.]</span></p></article>
+<article class="fr tbc"><p class="k">Department</p><h3><span class="ph">[Department]</span></h3><p>Supervisor: <span class="ph">[if she wants it public]</span></p></article>
+<article class="fr tbc"><p class="k">Expected completion</p><h3><span class="ph">[Expected completion]</span></h3><p>Stage: <span class="ph">[stage of the work]</span></p></article>
+<article class="fr tbc"><p class="k">Presentations</p><h3><span class="ph">[Where the work has been presented]</span></h3><p><span class="ph">[Papers and talks]</span></p></article></div>
+</section>
+
+<section id="writing" data-r="1.66" data-n="Writing" style="--r:1.66;--bg:#f4b9d3;--fg:#32101f;--wd:100">
+<header><h2>Writing</h2><p class="ratio"><b>1.66</b> European widescreen</p><p class="note">Essays, journalism, reviews</p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Essay</p><h3><span class="ph">[Title of her strongest essay]</span></h3><p class="m"><span class="ph">[Publication]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[One line that makes a stranger want to read it.]</span></p></article>
+<article class="fr tbc"><p class="k">Journalism</p><h3><span class="ph">[A reported piece she is proud of]</span></h3><p class="m"><span class="ph">[Outlet]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[What it covered, and why it still matters to her.]</span></p></article>
+<article class="fr tbc"><p class="k">Review</p><h3><span class="ph">[Review or column title]</span></h3><p class="m"><span class="ph">[Publication]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[One-line summary of the argument, not just the subject.]</span></p></article>
+<article class="fr"><p class="k">Journalism</p><h3>Writing for The Critique</h3><p class="m">The Critique · 2016–2019 · <span class="ph">[link]</span></p><p>Contributor and editor of the Journalism Department newsletter at Delhi College of Arts and Commerce.</p></article></div>
+</section>
+
+<section id="field-notes" data-r="1.19" data-n="Field notes" style="--r:1.19;--bg:#0d6a54;--fg:#fff;--wd:79">
+<header><h2>Field notes</h2><p class="ratio"><b>1.19</b> Early sound</p><p class="note">Short, dated entries</p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Note 1</p><h3><span class="ph">[A morning in the stacks]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[Archive / library]</span></p><p><span class="ph">[One line: what she went looking for, and what she found instead.]</span> <span class="ph">[The full field note lives here — a few short paragraphs, dated and unpolished.]</span></p></article>
+<article class="fr tbc"><p class="k">Note 2</p><h3><span class="ph">[A conversation that stayed]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[Field site / neighbourhood]</span></p><p><span class="ph">[Who she spoke with, in general terms, and the sentence she wrote down twice.]</span> <span class="ph">[Names and details only as far as her ethics approval and her subjects allow.]</span></p></article>
+<article class="fr tbc"><p class="k">Note 3</p><h3><span class="ph">[Something noticed on the walk home]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[On foot, Delhi]</span></p><p><span class="ph">[A wall, a signboard, a photograph she almost took.]</span> <span class="ph">[The small observations that later turn out to be the research.]</span></p></article></div>
+</section>
+
+<section id="photographs" data-r="2.39" data-n="Photographs" style="--r:2.39;--bg:#25273a;--fg:#fff;--wd:133">
+<header><h2>Photographs</h2><p class="ratio"><b>2.39</b> Scope</p><p class="note">Sample photographs, to be replaced with hers</p></header>
+<div class="frames"><figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Old Delhi"><img src="img1.jpg" width="426" height="640" alt="A narrow Old Delhi lane under tangled wires (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series I: <span class="ph">[Her series title]</span></b> Old Delhi · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Old Delhi lane"><img src="img5.jpg" width="466" height="700" alt="Two children walking down a lane under overhead wires (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series I: <span class="ph">[Her series title]</span></b> Old Delhi lane · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Archives"><img src="img2.jpg" width="600" height="600" alt="Tall library stacks filled with old books (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series II: <span class="ph">[Her series title]</span></b> Archives · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Library"><img src="img6.jpg" width="700" height="394" alt="Curved wooden shelves in a library (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series III: <span class="ph">[Her series title]</span></b> Library · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Streets"><img src="img3.jpg" width="640" height="419" alt="A sunlit lane with a cycle rickshaw (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series IV: <span class="ph">[Her series title]</span></b> Streets · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Delhi market"><img src="img8.jpg" width="600" height="420" alt="A crowded Delhi market street (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series IV: <span class="ph">[Her series title]</span></b> Delhi market · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Jamia campus"><img src="img4.jpg" width="640" height="480" alt="Red sandstone library building at Jamia Millia Islamia (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series V: <span class="ph">[Her series title]</span></b> Jamia campus · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure>
+<figure class="fr pic"><button type="button" aria-pressed="false" aria-label="Show the whole photograph: Jamia campus"><img src="img7.jpg" width="800" height="450" alt="Wide view of the red sandstone library building at Jamia Millia Islamia (sample photograph)" loading="lazy"><span class="hint">Show uncropped</span></button><figcaption><b>Series V: <span class="ph">[Her series title]</span></b> Jamia campus · sample photo<br><span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+</section>
+
+<section id="books" data-r="1.85" data-n="Books" style="--r:1.85;--bg:#cbd83f;--fg:#20240a;--wd:109">
+<header><h2>Books</h2><p class="ratio"><b>1.85</b> Flat widescreen</p><p class="note">Favourites and the antilibrary</p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Favourite 1</p><h3><span class="ph">[Favourite book one]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[One or two lines on why this book stayed — when she read it, what it changed, the page she keeps returning to.]</span></p></article>
+<article class="fr tbc"><p class="k">Favourite 2</p><h3><span class="ph">[Favourite book two]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></article>
+<article class="fr tbc"><p class="k">Favourite 3</p><h3><span class="ph">[Favourite book three]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></article>
+<article class="fr tbc"><p class="k">Favourite 4</p><h3><span class="ph">[Favourite book four]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></article>
+<article class="fr tbc"><p class="k">Favourite 5</p><h3><span class="ph">[Favourite book five]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></article></div><h3 class="sub">The antilibrary</h3><p class="subnote">Books owned, not yet read. The unread shelf is kept as a reminder of what she does not know yet.</p><div class="frames"><article class="fr tbc"><p class="k">Antilibrary · To read</p><h3><span class="ph">[Unread book one]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Why it is on the shelf — who pressed it into her hands, which chapter she keeps meaning to start.]</span></p></article>
+<article class="fr tbc"><p class="k">Antilibrary · Reading</p><h3><span class="ph">[Unread book two]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Where she has got to, honestly.]</span></p></article>
+<article class="fr tbc"><p class="k">Antilibrary · Rereading</p><h3><span class="ph">[Unread book three]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Returning with different questions.]</span></p></article>
+<article class="fr tbc"><p class="k">Antilibrary · To read</p><h3><span class="ph">[Unread book four]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The intimidating one. Everyone cites it; she is working up to it.]</span></p></article></div>
+</section>
+
+<section id="education" data-r="2.2" data-n="Education" style="--r:2.2;--bg:#cabffa;--fg:#1c1440;--wd:125">
+<header><h2>Education</h2><p class="ratio"><b>2.20</b> 70mm</p><p class="note">2016 to the present</p></header>
+<div class="frames"><article class="fr"><p class="k">In progress</p><h3>PhD</h3><p class="m">Jamia Millia Islamia, Delhi</p><p><span class="ph">[Department and topic]</span></p></article>
+<article class="fr"><p class="k">2021–2023</p><h3>MA Arts &amp; Aesthetics</h3><p class="m">Jawaharlal Nehru University (JNU)</p></article>
+<article class="fr"><p class="k">2019–2020</p><h3>PG Diploma in Journalism</h3><p class="m">Xavier Institute of Communications, Mumbai</p></article>
+<article class="fr"><p class="k">2016–2019</p><h3>BA Journalism</h3><p class="m">Delhi College of Arts and Commerce</p><p>Debating and Journalism societies; contributor and editor, <i>The Critique</i>; core member, Scoop ’19.</p></article></div>
+</section>
+
+<section id="about" data-r="0.56" data-n="About" style="--r:0.56;--bg:#f59a23;--fg:#2b1600;--wd:50">
+<header><h2>About</h2><p class="ratio"><b>0.56</b> Vertical phone video</p></header>
+<div class="frames"><div class="fr port"><img src="img5.jpg" width="466" height="700" alt="Two children walking down a lane under overhead wires (sample photograph)" loading="lazy"></div><article class="fr tbc"><p class="k">Bio</p><h3>Researcher, writer, photographer</h3><p><span class="ph">[Sample — her words go here.]</span> <span class="ph">[A second short paragraph: the city she works in, a morning ritual, the camera she carries.]</span></p></article>
+<article class="fr tbc"><p class="k">Languages</p><h3><span class="ph">[Languages she works in]</span></h3></article>
+<article class="fr tbc"><p class="k">Camera</p><h3><span class="ph">[Camera she carries]</span></h3></article>
+<article class="fr"><p class="k">Based in</p><h3>Delhi, India</h3></article></div>
+</section>
+
+<section id="contact" data-r="2.76" data-n="Contact" style="--r:2.76;--bg:#1f3fc4;--fg:#fff;--wd:150">
+<header><h2>Contact</h2><p class="ratio"><b>2.76</b> Ultra-wide 70mm</p><p class="note">Research conversations, writing commissions and talks</p></header>
+<div class="frames"><article class="fr tbc"><p class="k">Email</p><h3><span class="ph">[Email address]</span></h3></article>
+<article class="fr tbc"><p class="k">Social</p><h3><span class="ph">[Instagram link]</span></h3></article>
+<article class="fr tbc"><p class="k">Academic</p><h3><span class="ph">[Academic profile links]</span></h3></article></div>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var chart=document.getElementById("chart"),dark={intro:1,"field-notes":1,photographs:1,contact:1};
+function light(k){chart.querySelectorAll(".gate").forEach(function(g){g.classList.toggle("on",g.dataset.k===k)});chart.classList.toggle("lit-dark",!!dark[k]);}
+document.querySelectorAll("[data-k]").forEach(function(a){
+  ["pointerenter","focus"].forEach(function(e){a.addEventListener(e,function(){light(a.dataset.k)})});
+  ["pointerleave","blur"].forEach(function(e){a.addEventListener(e,function(){light(null)})});
+});
+// The gauge takes the shape of whichever section is on screen
+var gi=document.getElementById("gi"),gt=document.getElementById("gt"),secs=[].slice.call(document.querySelectorAll("section"));
+function gauge(){
+  var cur=secs[0];secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.5)cur=s});
+  var r=+cur.dataset.r;gi.style.width=(26*Math.sqrt(r)).toFixed(1)+"px";gi.style.height=(26/Math.sqrt(r)).toFixed(1)+"px";
+  gt.textContent=r.toFixed(2)+" "+cur.dataset.n;
+}
+addEventListener("scroll",gauge,{passive:true});addEventListener("resize",gauge);gauge();
+document.querySelectorAll(".pic button").forEach(function(b){b.addEventListener("click",function(){
+  var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.querySelector(".hint").textContent=on?"Crop to 2.39":"Show uncropped";
+})});
+})();
+</script>
+</body></html>

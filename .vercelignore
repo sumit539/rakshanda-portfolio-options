@@ -1,0 +1,12 @@
+# Notes, and older options that have their own Vercel sites
+*.md
+chooser-landing
+current
+dark-cinematic
+editorial-archive
+playful-framer
+previous-live
+reference-index
+warm-studio
+.env*
+.gitignore

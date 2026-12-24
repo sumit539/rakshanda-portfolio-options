@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rakshanda Afrin — Double Projection</title>
+<meta name="description" content="Rakshanda Afrin: PhD related to film at Jamia Millia Islamia, writer and photographer in Delhi.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Gantari:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%;display:block}a{color:inherit}ul,ol{list-style:none;padding:0}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
+body{--wall:#5d4150;--lit:#f5f6f8;--ink:#231820;--pale:#f3e3ea;background:var(--wall);color:var(--pale);font:400 17px/1.55 Gantari,sans-serif}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1,h2,h3,.sec{font-family:"Libre Caslon Display",serif;font-weight:400;line-height:1.08}
+.slide{background:var(--lit);color:var(--ink);border-radius:10px}
+.text{padding:clamp(24px,3vw,48px);display:flex;flex-direction:column;justify-content:safe center;gap:26px}
+.text h3{font-size:clamp(25px,2.5vw,40px);margin:4px 0 8px}.big h3{font-size:clamp(30px,3.6vw,56px)}.text p{max-width:46ch}
+.k{font-weight:600;color:#a3234e}.m{font-weight:500}.title{gap:18px}.title h1{font-size:clamp(54px,7vw,112px);line-height:.92;letter-spacing:-.01em}.title h1+p{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:21px}
+.e:has(~.e) h3,.e~.e h3{font-size:clamp(22px,1.9vw,30px)}
+.ph{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:.94em}
+.pic{background:#1b1318;color:#f5f6f8;margin:0;display:flex;flex-direction:column;overflow:hidden}.pic img{width:100%;height:auto;object-fit:contain}.pic figcaption{padding:12px 18px 14px;font-size:15px;line-height:1.45}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;border-bottom:0}.back:hover{text-decoration:underline;text-underline-offset:4px}
+.bar{padding:10px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.sec,.count,.ctl{display:none}
+.outline{display:flex;flex-wrap:wrap;gap:0 18px;padding:0 20px 14px}.outline a{min-height:44px;display:flex;align-items:center;text-decoration:none}
+.pair{padding:0 20px 40px;display:grid;gap:12px;scroll-margin-top:12px}.mh{font-size:44px;padding:16px 0 6px}
+@media(min-width:900px) and (min-height:560px){
+.js body,body.js{height:100svh;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;background:radial-gradient(60% 70% at 27% 48%,#8d6a7b,transparent),radial-gradient(60% 70% at 73% 48%,#8d6a7b,transparent),var(--wall)}
+.js .bar{padding:14px clamp(24px,3vw,48px);display:grid;grid-template-columns:1fr auto 1fr}.js .count{display:block;text-align:right;font-variant-numeric:tabular-nums}.js .sec{display:block;font-size:clamp(32px,3.6vw,52px);text-align:center;color:#fff}
+.js main{position:relative;min-height:0}
+.js .pair{position:absolute;inset:0;padding:6px clamp(24px,3vw,48px);grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);gap:clamp(20px,2.6vw,44px);pointer-events:none}.js .mh{display:none}
+.js .side{min-height:0;opacity:0;visibility:hidden;filter:blur(9px);transition:opacity .3s,filter .45s,visibility 0s .3s;grid-row:1}
+.js .slide{height:100%;box-shadow:0 0 70px rgba(255,240,247,.28)}.js .text{overflow:auto}
+.js .pair.on{pointer-events:auto}.js .pair.on .side{opacity:1;visibility:visible;filter:none;transition:opacity .35s .12s,filter .6s .12s,visibility 0s .12s}
+.js .pair .r{transition-delay:.32s,.32s,.6s}.js .pair.on .r{transition-delay:.5s,.5s,.5s}
+.js .pic img{flex:1;min-height:0}
+.js footer{padding:12px clamp(24px,3vw,48px) 16px;display:flex;align-items:end;gap:24px}
+.js .outline{padding:0;flex:1;flex-wrap:nowrap;justify-content:space-between;gap:10px;font-size:15px}
+.js .outline a{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:7px;white-space:nowrap}.js .outline a[aria-current]{color:#fff;font-weight:600}
+.js .ticks{display:flex;gap:4px;height:8px}.js .ticks i{width:12px;height:8px;border:1px solid currentColor;border-radius:1px}.js .ticks i.on{background:#fff}
+.js .ctl{display:flex;gap:8px}.ctl button{min-height:48px;padding:0 20px;border-radius:8px;border:1px solid #fff;background:transparent;font-weight:600;color:#fff;white-space:nowrap}.ctl button.nx{background:#fff;color:var(--ink)}.ctl button:disabled{opacity:.4;cursor:default}
+}
+@media(min-width:900px) and (max-width:1180px){.js .outline{font-size:13px;gap:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<div class="bar"><a class="back" href="https://rakshanda-portfolio-options.vercel.app/">← All options</a><p class="sec" id="sec" aria-live="polite">Introduction</p><p class="count" id="count"></p></div>
+<main>
+<section class="pair" id="intro" data-sec="intro" aria-label="Introduction">
+
+<div class="side l"><div class="slide text title"><h1>Rakshanda<br>Afrin</h1><p>Researcher, writer, photographer</p><p>Rakshanda Afrin is an arts student in Delhi, doing a PhD related to film at Jamia Millia Islamia. She is also a writer and photographer. Before this: Arts &amp; Aesthetics at JNU, and journalism at Xavier Institute of Communications and Delhi College of Arts and Commerce.</p><p class="m">Delhi, India · Jamia Millia Islamia</p></div></div>
+<div class="side r"><figure class="slide pic"><img src="img1.jpg" width="426" height="640" alt="A narrow Old Delhi lane under tangled wires (sample photograph)" ><figcaption>Old Delhi · sample photo</figcaption></figure></div>
+</section>
+<section class="pair" id="now" data-sec="now" aria-label="Now">
+<h2 class="mh">Now</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Researching</p><h3><span class="ph">[Current chapter or question]</span></h3><p><span class="ph">[Where the work is this month — an archive, a field site, a draft that will not behave.]</span></p></div><div class="e"><p class="k">Writing</p><h3><span class="ph">[Current writing]</span></h3><p><span class="ph">[A chapter, an essay, a photo series — whatever is actually open in the next tab.]</span></p></div><div class="e"><p class="k">Reading</p><h3><span class="ph">[Book on her desk]</span></h3><p><span class="ph">[One line on why this one, now.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Photographing</p><h3><span class="ph">[Place she keeps returning to]</span></h3><p><span class="ph">[The series in progress, and what she is looking for in it.]</span></p></div><div class="e"><p class="k">Listening</p><h3><span class="ph">[Podcast, playlist or raga]</span></h3><p><span class="ph">[What is on while she writes.]</span></p></div><div class="e"><p class="k">Open to</p><h3><span class="ph">[Talks, commissions, collaborations]</span></h3><p><span class="ph">[What she would like to hear about — or “nothing this semester”, said plainly.]</span></p></div><p class="m">Last updated <span class="ph">[month year]</span></p></div></div>
+</section>
+<section class="pair" id="research" data-sec="research" aria-label="Research, pair 1 of 3">
+<h2 class="mh">Research</h2>
+<div class="side l"><div class="slide text big"><div class="e"><p class="k">Thesis title</p><h3><span class="ph">[Her thesis title, or the working question she is chasing.]</span></h3><p>PhD, Jamia Millia Islamia, in progress</p></div></div></div>
+<div class="side r"><div class="slide text big"><div class="e"><p class="k">Description</p><h3>What the thesis is about</h3><p><span class="ph">[Three or four lines, written for a curious stranger rather than an examiner: what she is studying, where, and why it matters to her.]</span></p></div></div></div>
+</section>
+<section class="pair" data-sec="research" aria-label="Research, pair 2 of 3">
+
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Interests</p><h3><span class="ph">[Research interest one]</span></h3><p><span class="ph">[Research interest two]</span><br><span class="ph">[Research interest three]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Method</p><h3><span class="ph">[A method — fieldwork, archives, interviews]</span></h3><p>Materials: <span class="ph">[The texts, images, or places the project works with.]</span></p></div></div></div>
+</section>
+<section class="pair" data-sec="research" aria-label="Research, pair 3 of 3">
+
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Department</p><h3><span class="ph">[Department]</span></h3><p>Supervisor: <span class="ph">[if she wants it public]</span></p></div><div class="e"><p class="k">Expected completion</p><h3><span class="ph">[Expected completion]</span></h3><p>Stage: <span class="ph">[stage of the work]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Presentations</p><h3><span class="ph">[Where the work has been presented]</span></h3><p><span class="ph">[Papers and talks]</span></p></div></div></div>
+</section>
+<section class="pair" id="writing" data-sec="writing" aria-label="Writing, pair 1 of 2">
+<h2 class="mh">Writing</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Essay</p><h3><span class="ph">[Title of her strongest essay]</span></h3><p class="m"><span class="ph">[Publication]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[One line that makes a stranger want to read it.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Journalism</p><h3><span class="ph">[A reported piece she is proud of]</span></h3><p class="m"><span class="ph">[Outlet]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[What it covered, and why it still matters to her.]</span></p></div></div></div>
+</section>
+<section class="pair" data-sec="writing" aria-label="Writing, pair 2 of 2">
+
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Review</p><h3><span class="ph">[Review or column title]</span></h3><p class="m"><span class="ph">[Publication]</span> · <span class="ph">[date]</span> · <span class="ph">[link]</span></p><p><span class="ph">[One-line summary of the argument, not just the subject.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Journalism</p><h3>Writing for The Critique</h3><p class="m">The Critique · 2016–2019 · <span class="ph">[link]</span></p><p>Contributor and editor of the Journalism Department newsletter at Delhi College of Arts and Commerce.</p></div></div></div>
+</section>
+<section class="pair" id="field-notes" data-sec="field-notes" aria-label="Field notes, pair 1 of 2">
+<h2 class="mh">Field notes</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Note 1</p><h3><span class="ph">[A morning in the stacks]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[Archive / library]</span></p><p><span class="ph">[One line: what she went looking for, and what she found instead.]</span> <span class="ph">[The full field note lives here — a few short paragraphs, dated and unpolished.]</span></p></div></div></div>
+<div class="side r"><figure class="slide pic"><img src="img2.jpg" width="600" height="600" alt="Tall library stacks filled with old books (sample photograph)" ><figcaption>Archives · sample photo</figcaption></figure></div>
+</section>
+<section class="pair" data-sec="field-notes" aria-label="Field notes, pair 2 of 2">
+
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Note 2</p><h3><span class="ph">[A conversation that stayed]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[Field site / neighbourhood]</span></p><p><span class="ph">[Who she spoke with, in general terms, and the sentence she wrote down twice.]</span> <span class="ph">[Names and details only as far as her ethics approval and her subjects allow.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Note 3</p><h3><span class="ph">[Something noticed on the walk home]</span></h3><p class="m"><span class="ph">[Date]</span> · <span class="ph">[On foot, Delhi]</span></p><p><span class="ph">[A wall, a signboard, a photograph she almost took.]</span> <span class="ph">[The small observations that later turn out to be the research.]</span></p></div></div></div>
+</section>
+<section class="pair" id="photographs" data-sec="photographs" aria-label="Photographs, pair 1 of 4">
+<h2 class="mh">Photographs</h2>
+<div class="side l"><figure class="slide pic"><img src="img1.jpg" width="426" height="640" alt="A narrow Old Delhi lane under tangled wires (sample photograph)" ><figcaption><b>Series I: <span class="ph">[Her series title]</span></b> Old Delhi · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+<div class="side r"><figure class="slide pic"><img src="img5.jpg" width="466" height="700" alt="Two children walking down a lane under overhead wires (sample photograph)" ><figcaption><b>Series I: <span class="ph">[Her series title]</span></b> Old Delhi lane · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+</section>
+<section class="pair" data-sec="photographs" aria-label="Photographs, pair 2 of 4">
+
+<div class="side l"><figure class="slide pic"><img src="img2.jpg" width="600" height="600" alt="Tall library stacks filled with old books (sample photograph)" ><figcaption><b>Series II: <span class="ph">[Her series title]</span></b> Archives · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+<div class="side r"><figure class="slide pic"><img src="img6.jpg" width="700" height="394" alt="Curved wooden shelves in a library (sample photograph)" ><figcaption><b>Series III: <span class="ph">[Her series title]</span></b> Library · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+</section>
+<section class="pair" data-sec="photographs" aria-label="Photographs, pair 3 of 4">
+
+<div class="side l"><figure class="slide pic"><img src="img3.jpg" width="640" height="419" alt="A sunlit lane with a cycle rickshaw (sample photograph)" ><figcaption><b>Series IV: <span class="ph">[Her series title]</span></b> Streets · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+<div class="side r"><figure class="slide pic"><img src="img8.jpg" width="600" height="420" alt="A crowded Delhi market street (sample photograph)" ><figcaption><b>Series IV: <span class="ph">[Her series title]</span></b> Delhi market · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+</section>
+<section class="pair" data-sec="photographs" aria-label="Photographs, pair 4 of 4">
+
+<div class="side l"><figure class="slide pic"><img src="img4.jpg" width="640" height="480" alt="Red sandstone library building at Jamia Millia Islamia (sample photograph)" ><figcaption><b>Series V: <span class="ph">[Her series title]</span></b> Jamia campus · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+<div class="side r"><figure class="slide pic"><img src="img7.jpg" width="800" height="450" alt="Wide view of the red sandstone library building at Jamia Millia Islamia (sample photograph)" ><figcaption><b>Series V: <span class="ph">[Her series title]</span></b> Jamia campus · sample photo. <span class="ph">[Caption: place, date, and a line on what the frame holds.]</span></figcaption></figure></div>
+</section>
+<section class="pair" id="books" data-sec="books" aria-label="Books, pair 1 of 2">
+<h2 class="mh">Books</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Favourite 1</p><h3><span class="ph">[Favourite book one]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[One or two lines on why this book stayed — when she read it, what it changed, the page she keeps returning to.]</span></p></div><div class="e"><p class="k">Favourite 2</p><h3><span class="ph">[Favourite book two]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Favourite 3</p><h3><span class="ph">[Favourite book three]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></div><div class="e"><p class="k">Favourite 4</p><h3><span class="ph">[Favourite book four]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></div><div class="e"><p class="k">Favourite 5</p><h3><span class="ph">[Favourite book five]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The note she would tuck inside the cover.]</span></p></div></div></div>
+</section>
+<section class="pair" data-sec="books" aria-label="Books, pair 2 of 2">
+
+<div class="side l"><div class="slide text"><p class="intro"><b>The antilibrary.</b> Books owned, not yet read. The unread shelf is kept as a reminder of what she does not know yet.</p><div class="e"><p class="k">Antilibrary · To read</p><h3><span class="ph">[Unread book one]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Why it is on the shelf — who pressed it into her hands, which chapter she keeps meaning to start.]</span></p></div><div class="e"><p class="k">Antilibrary · Reading</p><h3><span class="ph">[Unread book two]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Where she has got to, honestly.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Antilibrary · Rereading</p><h3><span class="ph">[Unread book three]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[Returning with different questions.]</span></p></div><div class="e"><p class="k">Antilibrary · To read</p><h3><span class="ph">[Unread book four]</span></h3><p class="m"><span class="ph">[Author]</span></p><p><span class="ph">[The intimidating one. Everyone cites it; she is working up to it.]</span></p></div></div></div>
+</section>
+<section class="pair" id="education" data-sec="education" aria-label="Education, pair 1 of 2">
+<h2 class="mh">Education</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">In progress</p><h3>PhD</h3><p class="m">Jamia Millia Islamia, Delhi</p><p><span class="ph">[Department and topic]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">2021–2023</p><h3>MA Arts &amp; Aesthetics</h3><p class="m">Jawaharlal Nehru University (JNU)</p></div></div></div>
+</section>
+<section class="pair" data-sec="education" aria-label="Education, pair 2 of 2">
+
+<div class="side l"><div class="slide text"><div class="e"><p class="k">2019–2020</p><h3>PG Diploma in Journalism</h3><p class="m">Xavier Institute of Communications, Mumbai</p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">2016–2019</p><h3>BA Journalism</h3><p class="m">Delhi College of Arts and Commerce</p><p>Debating and Journalism societies; contributor and editor, <i>The Critique</i>; core member, Scoop ’19.</p></div></div></div>
+</section>
+<section class="pair" id="about" data-sec="about" aria-label="About">
+<h2 class="mh">About</h2>
+<div class="side l"><div class="slide text"><div class="e"><p class="k">Bio</p><h3>Researcher, writer, photographer</h3><p><span class="ph">[Sample — her words go here.]</span> <span class="ph">[A second short paragraph: the city she works in, a morning ritual, the camera she carries.]</span></p></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Languages</p><h3><span class="ph">[Languages she works in]</span></h3></div><div class="e"><p class="k">Camera</p><h3><span class="ph">[Camera she carries]</span></h3></div><div class="e"><p class="k">Based in</p><h3>Delhi, India</h3></div></div></div>
+</section>
+<section class="pair" id="contact" data-sec="contact" aria-label="Contact">
+<h2 class="mh">Contact</h2>
+<div class="side l"><div class="slide text big"><div class="e"><p class="k">Email</p><h3><span class="ph">[Email address]</span></h3></div></div></div>
+<div class="side r"><div class="slide text"><div class="e"><p class="k">Social</p><h3><span class="ph">[Instagram link]</span></h3></div><div class="e"><p class="k">Academic</p><h3><span class="ph">[Academic profile links]</span></h3></div></div></div>
+</section>
+</main>
+<footer><nav class="outline" aria-label="Sections">
+<a href="#intro" data-s="intro">Introduction<span class="ticks" aria-hidden="true"><i></i></span></a>
+<a href="#now" data-s="now">Now<span class="ticks" aria-hidden="true"><i></i></span></a>
+<a href="#research" data-s="research">Research<span class="ticks" aria-hidden="true"><i></i><i></i><i></i></span></a>
+<a href="#writing" data-s="writing">Writing<span class="ticks" aria-hidden="true"><i></i><i></i></span></a>
+<a href="#field-notes" data-s="field-notes">Field notes<span class="ticks" aria-hidden="true"><i></i><i></i></span></a>
+<a href="#photographs" data-s="photographs">Photographs<span class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
+<a href="#books" data-s="books">Books<span class="ticks" aria-hidden="true"><i></i><i></i></span></a>
+<a href="#education" data-s="education">Education<span class="ticks" aria-hidden="true"><i></i><i></i></span></a>
+<a href="#about" data-s="about">About<span class="ticks" aria-hidden="true"><i></i></span></a>
+<a href="#contact" data-s="contact">Contact<span class="ticks" aria-hidden="true"><i></i></span></a>
+</nav><div class="ctl"><button type="button" id="pv">← Back</button><button type="button" id="nx" class="nx">Next pair →</button></div></footer>
+<script>
+(function(){
+"use strict";
+// Wide screens: a stage with two projectors. Small screens (or no script): the pairs simply stack.
+document.body.classList.add("js");
+var mq=matchMedia("(min-width:900px) and (min-height:560px)"),pairs=[].slice.call(document.querySelectorAll(".pair")),links=[].slice.call(document.querySelectorAll(".outline a")),at=0;
+var names={};links.forEach(function(a){names[a.dataset.s]=a.firstChild.textContent});
+var ticks=[].slice.call(document.querySelectorAll(".ticks i"));
+function show(n,keep){
+  at=Math.max(0,Math.min(pairs.length-1,n));var sec=pairs[at].dataset.sec;
+  pairs.forEach(function(p,i){p.classList.toggle("on",i===at)});ticks.forEach(function(t,i){t.classList.toggle("on",i===at)});
+  links.forEach(function(a){if(a.dataset.s===sec)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
+  document.getElementById("sec").textContent=names[sec];document.getElementById("count").textContent="Pair "+(at+1)+" of "+pairs.length;
+  document.getElementById("pv").disabled=at===0;document.getElementById("nx").disabled=at===pairs.length-1;
+  if(!keep&&mq.matches)history.replaceState(null,"","#"+sec);
+}
+function first(id){for(var i=0;i<pairs.length;i++)if(pairs[i].dataset.sec===id)return i;return 0}
+document.getElementById("nx").addEventListener("click",function(){show(at+1)});
+document.getElementById("pv").addEventListener("click",function(){show(at-1)});
+links.forEach(function(a){a.addEventListener("click",function(e){if(mq.matches){e.preventDefault();show(first(a.dataset.s))}})});
+addEventListener("keydown",function(e){if(!mq.matches||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==="ArrowRight"||e.key==="PageDown"){e.preventDefault();show(at+1)}
+  if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();show(at-1)}});
+addEventListener("hashchange",function(){if(mq.matches)show(first(location.hash.slice(1)),true)});
+show(first(location.hash.slice(1)),true);
+})();
+</script>
+</body></html>
