@@ -55,5 +55,7 @@ Text in [square brackets] is placeholder for Rakshanda to supply. The fields are
 - River and state shapes in `first-light/`: © OpenStreetMap contributors (ODbL). State shapes are simplified and approximate.
 - Town lights in `first-light/map/built.webp`: World Settlement Footprint Evolution, DLR, CC BY 4.0, adapted. The spread before 1985 is an illustration.
 - Film and cinema dates in `first-light/` come from press accounts and Wikipedia, linked on the page ("About this map"). Some accounts disagree. Rakshanda should check them.
-- Photographs `first-light/place-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
+- Awards in `first-light/` come from Wikipedia and press reports, linked on the page. Rakshanda should check them.
+- World outline on the film cards: Natural Earth, public domain.
+- Photographs `first-light/place-*.webp` and portraits `first-light/by-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
 - Fonts: Google Fonts, open licences.
