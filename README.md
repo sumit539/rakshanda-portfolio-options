@@ -25,6 +25,10 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 20. Zoetrope (`zoetrope/`)
 21. First Light (`first-light/`)
 
+Two options come in several versions, side by side, for Rakshanda to choose from:
+`first-light/looks/` (seven colour looks) and `night-map/looks/` (two versions). Once
+one is chosen, it replaces the main page and the `looks/` folder can go.
+
 `previous-live/index.html` is the previous live portfolio
 (https://rakshanda-afrin-portfolio.vercel.app/).
 
