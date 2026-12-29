@@ -25,6 +25,7 @@ Hub: https://rakshanda-portfolio-options.vercel.app/
 20. Zoetrope (`zoetrope/`)
 21. First Light (`first-light/`)
 22. Long Take (`long-take/`)
+23. Shadow Play (`shadow-play/`)
 
 Two options come in several versions, side by side, for Rakshanda to choose from:
 `first-light/looks/` (seven colour looks) and `night-map/looks/` (two versions). Once
@@ -64,4 +65,5 @@ Text in [square brackets] is placeholder for Rakshanda to supply. The fields are
 - World outline on the film cards: Natural Earth, public domain.
 - Photographs `first-light/place-*.webp` and portraits `first-light/by-*.webp`: Wikimedia Commons, credited on each card with its licence, cropped and resized.
 - Pictures in `long-take/*.webp`: Wikimedia Commons, public domain, CC BY or CC BY-SA, credited with links at the foot of the page. Each is cropped, retouched and placed inside the next; the combined pictures are shared under CC BY-SA 4.0. The film map (`#film-map`) marks 34 films, cinema halls and directors. Its facts come from Wikipedia and press reports, mostly the same ones as `first-light/`, and Rakshanda should check them, along with the reading list. Portraits and place pictures are credited on the page. The one-shot scroll follows the "Renaissance Film" idea in [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) (MIT); no code or images from it are used.
+- Everything in the `shadow-play/` ride is drawn in code; no outside pictures or sounds are used. The ride idea was suggested by hopsec.dev and the look by the cut-paper films of Lotte Reiniger; no code or images come from either. The vehicles and scenery are imagined. Her home state (Assam) and school (Don Bosco) were given by the site owner; the town and year are still needed.
 - Fonts: Google Fonts, open licences.

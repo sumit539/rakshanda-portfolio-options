@@ -1,6 +1,6 @@
 # Content inventory
 
-Fields found across the seven existing options. Options 8-22 carry all of them.
+Fields found across the seven existing options. Options 8-23 carry all of them.
 "Known" means the repo or the brief states it. "Needed" means it is still a placeholder.
 
 | Section | Field | Status |
@@ -17,6 +17,7 @@ Fields found across the seven existing options. Options 8-22 carry all of them.
 | Books | Five favourites: title, author, note | Needed |
 | | Antilibrary, four books: title, author, status, note | Needed |
 | Education | Four entries | Known; PhD department and topic needed |
+| | School: Class 12, Don Bosco, Assam (Shadow Play only) | Known; town and year needed |
 | About | Longer bio, languages, camera | Needed |
 | Contact | Email, social, academic links | Needed |
 
